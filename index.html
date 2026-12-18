@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      TurboTools - Converter, Comprimir e Editar Imagens Online Grátis
+    </title>
+    <meta name="theme-color" content="#0b1324" />
+    <meta
+      name="description"
+      content="Converta PNG para JPG, JPG para PNG, WebP, comprima, redimensione, recorte e crie foto 3x4 grátis no navegador. Processamento rápido, seguro e sem API."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://turbotools.vercel.app/" />
+    <meta
+      property="og:title"
+      content="TurboTools - Ferramentas Gratuitas de Imagem Online"
+    />
+    <meta
+      property="og:description"
+      content="Editor de imagens grátis, compressor, conversor PNG/JPG/WebP e criador de foto 3x4 direto no navegador."
+    />
+    <meta property="og:site_name" content="TurboTools" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://turbotools.vercel.app/" />
+    <meta property="og:locale" content="pt_BR" />
+    <link rel="icon" type="image/svg+xml" href="assets/imagens/logo.svg" />
+    <meta
+      property="og:image"
+      content="https://turbotools.vercel.app/assets/imagens/og-image.png"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta
+      name="twitter:title"
+      content="TurboTools - Ferramentas de Imagens Grátis"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Converta, comprima e edite imagens online gratuitamente."
+    />
+
+    <meta
+      name="twitter:image"
+      content="https://turbotools.vercel.app/assets/imagens/og-image.png"
+    />
+
+    <meta
+      property="og:image:alt"
+      content="TurboTools - Ferramentas gratuitas de imagens"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TurboTools",
+        "url": "https://turbotools.vercel.app/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "pt-BR",
+        "description": "Portal gratuito para converter imagem online, comprimir imagem grátis, redimensionar foto e criar foto 3x4 diretamente no navegador."
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <img src="assets/imagens/logo.svg" alt="Logo TurboTools" />
+          Turbo<span>Tools</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html" class="active">Início</a>
+          <a href="#ferramentas">Ferramentas</a>
+          <a href="paginas/sobre.html">Sobre</a>
+          <a href="paginas/contato.html">Contato</a>
+          <a href="paginas/privacidade.html">Privacidade</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-badge">
+          ⚡ 100% Gratuito • Processamento Local no Navegador
+        </div>
+        <h1>Converta, comprima e edite imagens <span>em segundos</span></h1>
+        <p>
+          O TurboTools oferece 12 ferramentas essenciais para converter imagem
+          online, reduzir tamanho de imagem, redimensionar foto, aplicar filtros
+          e criar foto 3x4 sem enviar seus arquivos para servidores externos.
+        </p>
+        <div class="hero-actions">
+          <a href="#ferramentas" class="btn btn-primary"
+            >Explorar Ferramentas</a
+          >
+          <a href="#workspace" class="btn btn-secondary">Abrir Editor Agora</a>
+        </div>
+      </section>
+
+      <!-- ESPAÇO DE PUBLICIDADE ADCASH: PÁGINA INICIAL (TOPO) -->
+      <aside
+        class="ad-slot"
+        id="adcash-home-top"
+        aria-label="Espaço reservado para publicidade"
+      >
+        <span class="ad-slot-label">Publicidade • Adcash</span>
+        <span>Insira seu código oficial Adcash (Banner Topo) aqui.</span>
+      </aside>
+
+      <section id="ferramentas">
+        <div class="section-header">
+          <h2>Todas as Ferramentas de Imagem</h2>
+          <p>
+            Escolha uma opção abaixo para abrir instantaneamente no painel de
+            edição.
+          </p>
+        </div>
+        <div class="tools-grid" id="toolsGrid"></div>
+      </section>
+
+      <!-- ESPAÇO DE PUBLICIDADE ADCASH: ABAIXO DAS FERRAMENTAS -->
+      <aside
+        class="ad-slot"
+        id="adcash-below-tools"
+        aria-label="Espaço reservado para publicidade"
+      >
+        <span class="ad-slot-label">Publicidade • Adcash</span>
+        <span
+          >Insira seu código oficial Adcash (Abaixo das ferramentas) aqui.</span
+        >
+      </aside>
+
+      <section class="workspace-section" id="workspace" aria-live="polite">
+        <div class="workspace-header">
+          <div>
+            <h2 id="workspaceTitle">🔄 PNG para JPG</h2>
+            <p id="workspaceDesc">
+              Selecione uma ferramenta acima e envie sua imagem para começar.
+            </p>
+          </div>
+          <button type="button" class="btn btn-secondary" id="resetBtn">
+            Limpar
+          </button>
+        </div>
+
+        <div class="workspace-grid">
+          <div>
+            <div
+              class="upload-zone"
+              id="uploadZone"
+              role="button"
+              tabindex="0"
+              aria-label="Área de envio de imagem"
+            >
+              <div class="upload-icon" aria-hidden="true">📁</div>
+              <p id="uploadText">
+                Clique ou arraste sua imagem aqui (PNG, JPG, WebP)
+              </p>
+              <span class="btn btn-outline">Selecionar Imagem</span>
+              <input
+                type="file"
+                id="imageInput"
+                class="file-input-hidden"
+                accept="image/*"
+              />
+            </div>
+
+            <div class="controls-panel" id="controlsPanel"></div>
+
+            <div class="workspace-actions">
+              <button type="button" class="btn btn-primary" id="processBtn">
+                Processar Imagem
+              </button>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="downloadBtn"
+                disabled
+              >
+                Baixar Resultado
+              </button>
+            </div>
+
+            <div class="status-banner" id="statusBanner" role="status"></div>
+          </div>
+
+          <div class="preview-panel">
+            <div class="preview-box" id="previewBox">
+              <div class="preview-placeholder">
+                Envie uma imagem para visualizar a prévia aqui.
+              </div>
+            </div>
+            <div class="file-info-bar" id="fileInfoBar">
+              Nenhuma imagem carregada.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ESPAÇO DE PUBLICIDADE ADCASH: ENTRE SEÇÕES -->
+      <aside
+        class="ad-slot"
+        id="adcash-between-sections"
+        aria-label="Espaço reservado para publicidade"
+      >
+        <span class="ad-slot-label">Publicidade • Adcash</span>
+        <span>Insira seu código oficial Adcash (Entre seções) aqui.</span>
+      </aside>
+
+      <section>
+        <div class="section-header">
+          <h2>Por que usar o TurboTools?</h2>
+          <p>
+            Privacidade real, velocidade instantânea e qualidade profissional em
+            qualquer dispositivo.
+          </p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Privacidade Total</h3>
+            <p>
+              Suas fotos nunca saem do seu computador ou celular. Todo o
+              processamento acontece via HTML5 Canvas API no navegador.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Sem Limites ou APIs Pagas</h3>
+            <p>
+              Use o conversor PNG para JPG, JPG para PNG, WebP e compressor de
+              imagem grátis quantas vezes quiser, sem cadastro.
+            </p>
+          </article>
+          <article class="feature-card">
+            <h3>Rápido e Responsivo</h3>
+            <p>
+              Interface otimizada para desktop, tablet e celulares, perfeita
+              para editar e reduzir tamanho de imagem em qualquer lugar.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <!-- ESPAÇO DE PUBLICIDADE ADCASH: RODAPÉ -->
+        <aside
+          class="ad-slot"
+          id="adcash-footer"
+          aria-label="Espaço reservado para publicidade"
+        >
+          <span class="ad-slot-label">Publicidade • Adcash</span>
+          <span>Insira seu código oficial Adcash (Rodapé) aqui.</span>
+        </aside>
+
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>TurboTools</h3>
+            <p>
+              Portal gratuito de ferramentas para converter, comprimir e editar
+              imagens online com segurança e rapidez.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Institucional</h3>
+            <a href="paginas/sobre.html">Sobre Nós</a>
+            <a href="paginas/contato.html">Contato</a>
+            <a href="paginas/privacidade.html">Política de Privacidade</a>
+            <a href="paginas/termos.html">Termos de Uso</a>
+          </div>
+          <div class="footer-col">
+            <h3>Ferramentas Populares</h3>
+            <a href="#ferramentas">Converter PNG para JPG</a>
+            <a href="#ferramentas">Comprimir Imagem Grátis</a>
+            <a href="#ferramentas">Converter Imagem WebP</a>
+            <a href="#ferramentas">Criar Foto 3x4</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2026 TurboTools. Todos os direitos reservados.
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="cookie-banner"
+      id="cookieBanner"
+      role="dialog"
+      aria-label="Consentimento de cookies"
+    >
+      <p>
+        Utilizamos armazenamento local e cookies para melhorar sua experiência e
+        exibir anúncios relevantes via Adcash. Ao continuar, você concorda com
+        nossa <a href="paginas/privacidade.html">Política de Privacidade</a>.
+      </p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn-secondary" id="declineCookies">
+          Recusar
+        </button>
+        <button type="button" class="btn btn-primary" id="acceptCookies">
+          Aceitar
+        </button>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
